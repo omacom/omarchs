@@ -8,7 +8,7 @@ A single Cloudflare Worker serves the page and both portraits — no build step,
 
 - `index.html` — the page
 - `worker.mjs` — Worker entry: serves the HTML, the portraits, redirects www → apex
-- `omarch-king.jpeg` / `omarch-queen.jpeg` — Their Majesties (uploaded as `king.jpeg` / `queen.jpeg` modules)
+- `omarch-king.jpeg` / `omarch-queen.jpeg` — Their Majesties, in pixel art (uploaded as `king.jpeg` / `queen.jpeg` modules)
 - `bin/serve` — local preview with live reload
 - `og.jpeg` — 1200×630 Open Graph card (both monarchs, gold divider)
 
